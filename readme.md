@@ -42,3 +42,7 @@ npm test
 - MVP 依赖本机 `codex` 命令，不在应用内保存 API key。
 - 网络权限默认关闭并在运行记录中明确展示；Codex 的真实文件权限由每次运行传入的 sandbox 强制执行。
 - “Run & history”支持直接、任务和日历三种入口标记及本地引用；后续任务/日历页面可直接调用同一 IPC 契约。
+
+## 接入验证
+
+- [Codex 本机登录与接入路径验证](docs/codex-integration-validation.md)：SDK、稳定 CLI 与实验性 App Server 的实测能力矩阵、版本约束和降级建议。
