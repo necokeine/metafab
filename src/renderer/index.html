@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'">
+  <title>Metafab Agents</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">M</span><div><b>Metafab</b><small>Local agent studio</small></div></div>
+      <nav><button class="nav active">◫ <span>Agents</span></button><button class="nav" disabled>◷ <span>Sessions</span></button><button class="nav" disabled>▦ <span>Calendar</span></button></nav>
+      <div class="local"><span class="dot"></span><div><b>Local workspace</b><small id="workspace">Loading…</small></div></div>
+    </aside>
+
+    <section class="content">
+      <header><div><p class="eyebrow">WORKSPACE</p><h1>Agents</h1><p>Create focused operators with explicit permissions and durable run history.</p></div><button id="new-agent" class="primary">＋ New agent</button></header>
+      <div class="workspace">
+        <section class="agent-list-panel">
+          <div class="section-title"><b>Your agents</b><span id="agent-count"></span></div>
+          <div id="agent-list" class="agent-list"></div>
+          <div class="section-title template-title"><b>Templates</b></div>
+          <div id="template-list" class="template-list"></div>
+        </section>
+
+        <section id="detail" class="detail-panel"></section>
+      </div>
+    </section>
+  </main>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
